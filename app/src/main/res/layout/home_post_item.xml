@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="20dp"
+    android:padding="12dp"
+    android:background="@drawable/post_card_bg">
+
+    <RelativeLayout
+        android:id="@+id/authorClickableArea"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground">
+
+        <RelativeLayout
+            android:id="@+id/profileContainer"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_alignParentStart="true">
+
+            <ImageView
+                android:id="@+id/userProfilePic"
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:background="@drawable/circle_mask"
+                android:scaleType="centerCrop" />
+
+            <ImageView
+                android:id="@+id/wallIcon"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/cite" />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/profileContainer"
+            android:layout_marginStart="12dp"
+            android:layout_centerVertical="true"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/userName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Juan Tamad"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/segoeui_bold"/>
+
+                <TextView
+                    android:id="@+id/postWall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="CITE"
+                    android:textColor="#888888"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/segoeui_regular"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/postTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2h"
+                android:textColor="#777777"
+                android:textSize="12sp"
+                android:fontFamily="@font/segoeui_regular"/>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/postTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Post Title"
+        android:textColor="#000000"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/segoeui_bold"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/postContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="This is the post content."
+        android:textColor="#222222"
+        android:textSize="14sp"
+        android:fontFamily="@font/segoeui_regular"
+        android:layout_marginBottom="12dp" />
+
+    <LinearLayout
+        android:id="@+id/imagesContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/postImage1"
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="#80D9D9D9"
+            android:scaleType="centerCrop" />
+
+        <ImageView
+            android:id="@+id/postImage2"
+            android:layout_width="0dp"
+            android:layout_height="150dp"
+            android:layout_weight="1"
+            android:background="#80D9D9D9"
+            android:scaleType="centerCrop" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="200dp"
+        android:layout_height="188dp"
+        android:src="@drawable/test"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="50dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:id="@+id/appName"
+        android:text="U-PLUG"
+        android:textSize="53sp"
+        android:textColor="#E7F0DC"
+        android:fontFamily="@font/segoeui_bold"
+        app:layout_constraintTop_toBottomOf="@id/logoImage"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/tagline"
+        android:text="'Your Digital Campus Experience'"
+        android:textSize="16sp"
+        android:textColor="#E7F0DC"
+        android:fontFamily="@font/segoeui_italic"
+        android:textStyle="italic"
+        app:layout_constraintTop_toBottomOf="@id/appName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp"
+        android:textAlignment="center"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/googleBtn"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:text="Continue with Google"
+        app:icon="@drawable/google"
+        app:iconTint="@null"
+        app:iconGravity="textStart"
+        app:iconSize="25dp"
+        android:textSize="18sp"
+        android:textColor="@color/pine_green"
+        android:fontFamily="@font/segoeui_bold"
+        android:background="@drawable/google_btn_bg"
+        app:backgroundTint="@null"
+
+        app:layout_constraintTop_toBottomOf="@id/tagline"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.55"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:id="@+id/login_hint"
+        android:text="Only PHINMAed Accounts are allowed"
+        android:textColor="#E7F0DC"
+        android:fontFamily="@font/segoeui_italic"
+        android:textSize="15sp"
+        app:layout_constraintTop_toBottomOf="@id/googleBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:textAlignment="center"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
